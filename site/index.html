@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Arctic Reservations API</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- Scalar API Reference (MIT), pinned copy of @scalar/api-reference 1.89.0. Nothing is loaded from a CDN. -->
+    <script src="./scalar-standalone-1.89.0.js"></script>
+    <script>
+      Scalar.createApiReference('#app', {
+        url: './openapi.yaml',
+        showDeveloperTools: 'never',
+        agent: { disabled: true },
+      })
+    </script>
+  </body>
+</html>
